@@ -31,7 +31,7 @@ public class Main {
 
         System.out.println("Enter number:");
         int number3 = input.nextInt();
-        int counter = 0;
+        int counter = 1;
 
         while (counter <= 10) {
             System.out.println(number3 + " X " + counter + " = " + number3 * counter);
@@ -134,7 +134,7 @@ public class Main {
         /*
       9 - Write a Java program that takes a string and a number from the user,then prints the
           character in the given index.
-          // I have problem here.
+          // I solved problem here.
      */
 
         input.nextLine();
@@ -144,22 +144,7 @@ public class Main {
         System.out.println("Enter number: ");
         int number6 = input.nextInt();
 
-        switch (number6) {
-            case 1:
-                System.out.println("a");
-                break;
-
-            case 2:
-                System.out.println("b");
-                break;
-
-            case 3:
-                System.out.println("c");
-                break;
-            default:
-                System.out.println("out");
-
-        }
+        System.out.println(ss.charAt(number6));
 //---------------------------------------------------------------------------------------------------
         /*
       10 - Write a Java program to print the area and perimeter of a rectangle.
@@ -208,7 +193,7 @@ public class Main {
         long secondss = seconds % 60;
 
 
-        System.out.println(minutes + ":" + minutes + ":" + secondss);
+        System.out.println(hours + ":" + minutes + ":" + secondss);
 //---------------------------------------------------------------------------------------------------
       /*
     13 - Write a Java program that accepts four integers from the user and prints equal if all
@@ -235,8 +220,7 @@ public class Main {
         }
 //---------------------------------------------------------------------------------------------------
         /*
-     14 -  Write a Java program that reads an integer and check whether it is negative, zero, or
-        positive.
+     14 -  Write a Java program that reads an integer and check whether it is negative, zero, or positive.
      */
 
         System.out.println("Enter number: ");
@@ -256,18 +240,16 @@ public class Main {
        /*
      15 - Write a program to enter the numbers till the user wants and at the end it
       should display the count of positive, negative and zeros entered  (End loop use -1 , Don’t count -1).
-       // I have problem here.
+      // I solved problem here.
      */
-
-        System.out.println("Enter number and -1 to Exit:");
-        int num = input.nextInt();
         int pos = 0;
         int neg = 0;
         int zero = 0;
-
+         System.out.println("Enter number and -1 to Exit:");
+        while(true){
+        int num = input.nextInt();
             if (num == -1) {
-                System.out.println("Exit");
-                //break; (while)
+                break;
             } else if (num > 0) {
                 pos++;
             } else if (num < 0) {
@@ -275,10 +257,10 @@ public class Main {
             } else {
                 zero++;
             }
+        }
             System.out.println(pos + "Positive");
             System.out.println(neg + "negative");
             System.out.println(zero + "zero");
-
 
 //---------------------------------------------------------------------------------------------------
        /*
@@ -301,19 +283,28 @@ public class Main {
        /*
      17 - Write a program to enter the numbers till the user wants and at the end the
      program should display the largest and smallest numbers entered.
-      // I dont have time.
      */
 
-            System.out.println("Enter number;");
-            int number17 = input.nextInt();
+        System.out.println("How many numbers? ");
+        int n = input.nextInt();
 
-            int largest = 0;
-            int smallest = 0;
+        System.out.println("Enter the number : ");
+        int number7 = input.nextInt();
 
-            //for
-            //if
+        int largest = number7;
+        int smallest = number7;
 
+        for (int k = 1; k < n; k++) {
+            System.out.println("Enter the number : ");
+            number7 = input.nextInt();
 
+            if (number7 > largest) {
+                largest = number7;
+            }
+            if (number7 < smallest) {
+                smallest = number7;
+            }
+        }
             System.out.println("the largest number is: " + largest);
             System.out.println("the small number is: " + smallest);
 
@@ -321,18 +312,16 @@ public class Main {
        /*
      18 - Determine and print the number of times the character ‘a’ appears in the input
      entered by the user.
-      // I dont have time.
      */
 
             input.nextLine();
             System.out.println("Enter here to show how many times 'a' appear?: ");
             String sc = input.nextLine();
             int counters = 0;
-            //char ch = sc.charAt(d);
 
             for (int d = 0; d < sc.length(); d++) {
                 char ch = sc.charAt(d);
-                if (sc.charAt(d) == 'a' || sc.charAt(d) == 'A') { // or ignore method.
+                if (ch == 'a' || ch == 'A') {
                     counters++;
                 }
             }
