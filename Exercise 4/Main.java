@@ -60,7 +60,7 @@ New array after swapping the first and last elements: [40, 30, 20]*/
 
         swapped[0] = original[2];
         swapped[1] = original[1];
-        swapped[2] = original[0];
+        swapped[original.length-1] = original[0];
 
         System.out.println("New array after swapping the first and last elements:" +
                 " [" + swapped[0] + ", " + swapped[1] + ", " + swapped[2] + "]");
